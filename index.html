@@ -4,34 +4,37 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Felicitació de Nadal</title>
-<meta name="claude:search" content="Felicitació de Nadal interactiva d'un departament d'informàtica amb estètica de pàgina web dels anys 90. Es canta un karaoke de Jingle Bells, s'obre un regal que resulta ser un virus amb finestres d'error falses de Windows 95, l'informàtic de guàrdia salva el sistema i acaba amb un Bon Nadal i un llibre de visites. Dibuixos fets a mà, text WordArt, marquee, comptador de visites i neu d'asteriscs, com una pàgina de GeoCities.">
+<meta name="claude:search" content="Felicitació de Nadal interactiva d'un departament d'informàtica amb estètica de pàgina web dels anys 90. Es canta un karaoke de Jingle Bells, s'obre un regal que resulta ser un virus amb finestres d'error falses de Windows 95, l'informàtic de guàrdia salva el sistema i acaba amb un Bon Nadal i un llibre de visites compartit on tothom signa. Dibuixos fets a mà, text WordArt, marquee i neu d'asteriscs, com una pàgina de GeoCities.">
 <link rel="icon" id="fav" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: broma del dept. d'informàtica; cutre a consciència, polida al mil·límetre
-   IDEA: una pàgina personal de 1998 feta amb el Bloc de notes: WordArt, marquee, comptador, finestres de Windows 95
+   IDEA: una pàgina personal de 1998 feta amb el Bloc de notes: WordArt, marquee, finestres de Windows 95
    PICTURE: els dibuixos a mà originals, animats (regal, virus, informàtic, Bon Nadal)
    COLOUR and TYPE: blanc paper, gris Windows, groc obres, vermell alarma; Times + Comic Sans + Impact
-   LAYOUT: columna de 900px, una escena per pantalla, marquee a dalt i comptador a baix */
+   LAYOUT: columna de 900px, una escena per pantalla; al mòbil, l'essencial de cada escena cap en una pantalla */
 :root{color-scheme:light;--g:#c0c0c0;--gd:#808080;--nav:#000080;--y:#ffff00;--r:#d80020;--gr:#008a00;--cs:"Comic Sans MS","Comic Neue","Chalkboard SE",cursive;--ms:Tahoma,"MS Sans Serif",Verdana,sans-serif;--wa:Impact,Anton,"Arial Black",sans-serif}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:#fff;color:#000;font:18px/1.45 "Times New Roman",Times,serif;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}
+html{touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:#fff;color:#000;font:18px/1.45 "Times New Roman",Times,serif;overflow-x:clip;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 .wrap{flex:1;display:flex;flex-direction:column;overflow-x:clip}
-main{flex:1;width:min(100%,900px);margin:0 auto;padding:14px max(4vw,14px) 34px}
-button{font:inherit}
+main{flex:1;width:min(100%,900px);margin:0 auto;padding:14px max(4vw,14px) 90px}
+button{font:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .b95{font:700 16px var(--ms);color:#000;background:var(--g);border:0;padding:10px 18px;min-height:44px;cursor:pointer;box-shadow:inset -2px -2px #000,inset 2px 2px #fff,inset -4px -4px var(--gd),inset 4px 4px #dfdfdf}
 .b95:active{box-shadow:inset 2px 2px #000,inset -2px -2px #fff,inset 4px 4px var(--gd),inset -4px -4px #dfdfdf;padding-top:11px;padding-bottom:9px}
 .b95:focus-visible{outline:2px dotted #000;outline-offset:-7px}
+.b95:disabled{color:#808080;text-shadow:1px 1px 0 #fff;cursor:default}
 .big{font-size:20px;padding:14px 26px}
 .blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{visibility:hidden}}
 @keyframes spin{to{transform:rotate(1turn)}}
 @keyframes shk{0%,100%{transform:translate(0) rotate(0)}25%{transform:translate(-4px,2px) rotate(-4deg)}75%{transform:translate(4px,-2px) rotate(4deg)}}
 @keyframes slam{from{transform:scale(2.6) rotate(-10deg);opacity:0}}
+@keyframes pls{50%{transform:scale(1.07)}}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,44px);align-items:center}
 .pic{margin:0;position:relative;display:grid;place-items:center}
 .pic img{display:block;max-width:100%;height:auto;mix-blend-mode:multiply}
-@media(max-width:640px){.cols{grid-template-columns:minmax(0,1fr)}.cols .pic{order:-1}}
+@media(max-width:640px){.cols{grid-template-columns:minmax(0,1fr)}.cols .pic{order:-1}main{padding:10px 14px 60px}}
 .scr{animation:sin .35s ease-out}@keyframes sin{from{opacity:0;transform:scale(.985)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -40,7 +43,7 @@ button{font:inherit}
 
 <style>
 .mq{background:var(--y);font:700 17px var(--cs);color:#c00;padding:6px 0;border-block:7px solid #000;border-image:repeating-linear-gradient(45deg,#000 0 10px,var(--y) 10px 20px) 7}
-.wa{margin:8px 0 22px;font:400 clamp(32px,7.4vw,62px)/1.1 var(--wa);letter-spacing:.01em;text-wrap:balance}
+.wa{margin:8px 0 22px;font:400 clamp(28px,8.2vw,62px)/1.1 var(--wa);letter-spacing:.01em;text-wrap:balance;-webkit-user-select:none;user-select:none}
 .wa .w{display:inline-block;white-space:nowrap}
 .wa .ch{display:inline-block;-webkit-text-stroke:1.5px #000;animation:wave 1.8s ease-in-out infinite;animation-delay:calc(var(--i) * -.09s)}
 @keyframes wave{0%,100%{transform:translateY(0)}50%{transform:translateY(-.14em)}}
@@ -54,6 +57,7 @@ button{font:inherit}
 .wa[data-pal=xmas] .ch{color:var(--r);text-shadow:1px 1px 0 #000,2px 2px 0 #000,3px 3px 0 #000,4px 4px 0 #555}
 .wa[data-pal=xmas] .ch:nth-child(even){color:var(--gr)}
 body.tio .wa{font-family:var(--cs);font-weight:700}
+@media(max-width:640px){.mq{font-size:15px;padding:4px 0}.wa{margin:4px 0 12px;-webkit-text-stroke-width:1px}.wa .ch{-webkit-text-stroke-width:1px}.wa[data-pal=rainbow] .ch{text-shadow:1px 1px 0 #000,2px 2px 0 #333,3px 3px 0 #666}}
 </style>
 <div class="mq"><marquee id="mq" scrollamount="7"></marquee></div>
 
@@ -61,6 +65,10 @@ body.tio .wa{font-family:var(--cs);font-weight:700}
 <main id="main">
 
 <style>
+.rg{grid-template-areas:"list gift" "act gift"}
+.rg .kara{grid-area:list;align-self:end}
+.rg .act{grid-area:act;align-self:start}
+.rg .giftbox{grid-area:gift}
 .kara{position:relative;font-size:clamp(21px,3.4vw,27px);margin:0 0 4px;padding-left:1.6em}
 .kara li{width:max-content;padding:0 .25em;transform-origin:0 50%;transition:transform .12s,color .12s}
 .kara li:nth-child(5){margin-left:.7em}.kara li:nth-child(6){margin-left:1.4em}.kara li:nth-child(7){margin-left:2.1em}
@@ -73,22 +81,31 @@ body.tio .wa{font-family:var(--cs);font-weight:700}
 .arr{font:700 22px var(--cs);color:#c00}
 .giftbox{padding-top:40px}
 .gift{width:min(100%,290px);animation:wob 2.6s ease-in-out infinite;cursor:pointer;transform-origin:50% 90%}
-.gift:hover{animation:shk .3s linear infinite}
+@media(hover:hover){.gift:hover{animation:shk .3s linear infinite}}
 .gift.boom{animation:shk .07s linear infinite}
 @keyframes wob{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg) translateY(-8px)}}
-.obrem{position:absolute;top:0;left:4%;font:700 clamp(22px,3.6vw,28px) var(--cs);color:#c00;transform:rotate(-12deg);pointer-events:none}
+.obrem{position:absolute;top:0;left:4%;font:700 clamp(19px,3.6vw,28px) var(--cs);color:#c00;transform:rotate(-12deg);pointer-events:none}
 .fl{position:absolute;top:30px;left:calc(4% + 120px);width:64px;height:58px;overflow:visible;pointer-events:none;animation:boil .5s steps(1) infinite}
 @keyframes boil{50%{transform:rotate(4deg) translate(2px,-1px)}}
-@media(max-width:640px){.gift{width:min(62%,230px)}}
+@media(max-width:640px){
+  .rg{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"list gift" "act act";gap:6px 4px}
+  .rg .kara{align-self:center;font-size:20px;padding-left:1.2em}
+  .kara li{line-height:1.32}
+  .kara li:nth-child(5){margin-left:.5em}.kara li:nth-child(6){margin-left:1em}.kara li:nth-child(7){margin-left:1.5em}
+  .giftbox{padding-top:30px}.gift{width:min(100%,200px)}
+  .obrem{left:0}.fl{left:84px;top:20px;width:44px;height:40px}
+  .act{text-align:center}.hint{margin:4px 0 12px;font-size:13px}
+  .go{justify-content:center;gap:6px}.arr{font-size:15px}
+}
 </style>
 <section class="scr" id="s-regal" hidden>
   <h1 class="wa" data-pal="rainbow">Felicitació de nadal:</h1>
-  <div class="cols">
-    <div>
-      <ul class="kara" id="kara">
-        <li>Jingle</li><li>Bell</li><li>Jingle</li><li>Bell</li><li>Jingle</li><li>Jingle</li><li>Bell</li>
-        <span class="ball" id="ball"></span>
-      </ul>
+  <div class="cols rg">
+    <ul class="kara" id="kara">
+      <li>Jingle</li><li>Bell</li><li>Jingle</li><li>Bell</li><li>Jingle</li><li>Jingle</li><li>Bell</li>
+      <span class="ball" id="ball"></span>
+    </ul>
+    <div class="act">
       <p class="hint" id="hint">♪ Karaoke patrocinat pel dept. I.T. — fes clic a qualsevol lloc per activar el so</p>
       <div class="go"><span class="arr blink">→ → →</span><button class="b95 big" id="obrir">Obrir el regal</button><span class="arr blink">← ← ←</span></div>
     </div>
@@ -102,7 +119,7 @@ body.tio .wa{font-family:var(--cs);font-weight:700}
 
 <style>
 body.inf{cursor:wait;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='96'%3E%3Ctext x='18' y='58' font-family='Impact,sans-serif' font-size='28' fill='%23ffd9de' transform='rotate(-14 85 48)'%3EVIRUS%3C/text%3E%3C/svg%3E")}
-.flood{height:clamp(240px,50vh,480px);overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%)}
+.flood{height:clamp(200px,50vh,480px);overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%)}
 #vlist{margin:0;padding:0 0 4px 1.4em;font-weight:700}
 #vlist li{width:max-content;line-height:1.15;animation:vin .2s ease-out}
 @keyframes vin{from{transform:translateX(-30px) scale(1.6);opacity:0}}
@@ -114,11 +131,14 @@ body.inf{cursor:wait;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http:
 .vir{width:min(62%,210px);animation:vpul 2.2s ease-in-out infinite}
 @keyframes vpul{0%,100%{transform:rotate(-8deg) scale(1)}50%{transform:rotate(8deg) scale(1.12)}}
 #avisar{position:relative;z-index:35;background:#e8001c;color:#fff;text-shadow:1px 1px 0 #600;transition:translate .18s ease-out;animation:pls 1s ease-in-out infinite}
-@keyframes pls{50%{transform:scale(1.07)}}
 .dvd{position:fixed;inset:0;pointer-events:none;z-index:25;overflow:hidden;transition:opacity .5s}
-.dvd img{position:absolute;left:0;top:0;mix-blend-mode:multiply;will-change:transform}
+.dvd img{position:absolute;left:0;top:0;will-change:transform}
 .dvd.fade{opacity:0}
-@media(max-width:640px){.flood{height:36vh}.vir{width:34%}}
+@media(max-width:640px){
+  .flood{height:38vh;height:38dvh}.vir{width:34%}
+  #s-virus{padding-bottom:70px}
+  #avisar{position:fixed;left:10px;right:10px;bottom:10px;font-size:18px;padding:14px 12px}
+}
 </style>
 <section class="scr" id="s-virus" hidden>
   <h1 class="wa" data-pal="virus">Felicitació de <s>nadal</s> VIRUS:</h1>
@@ -150,7 +170,7 @@ body.inf{cursor:wait;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http:
 .ko img{width:44px;filter:grayscale(1);mix-blend-mode:multiply;display:block}
 .ko::after{content:"✖";position:absolute;inset:0;display:grid;place-items:center;color:var(--r);font:700 46px/1 var(--cs)}
 .hero{padding:30px 0}
-.stage{position:relative;width:min(100%,290px);aspect-ratio:327/515}
+.stage{position:relative;height:min(456px,66vh);height:min(456px,66dvh);aspect-ratio:327/515;max-width:100%}
 .rays{position:absolute;inset:-22%;border-radius:50%;background:repeating-conic-gradient(#ffe600 0 9deg,#fff 9deg 18deg);-webkit-mask-image:radial-gradient(closest-side,#000 50%,transparent);mask-image:radial-gradient(closest-side,#000 50%,transparent);animation:spin 24s linear infinite}
 .heroimg{position:relative;width:100%}
 .heroimg.slam{animation:slam .5s cubic-bezier(.2,1.6,.4,1) both}
@@ -161,7 +181,7 @@ body.inf{cursor:wait;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http:
 @keyframes fa{50%{opacity:0}}
 .glint{animation:tw 1.8s ease-in-out infinite}
 @keyframes tw{0%,55%,100%{transform:translate(178px,126px) scale(0)}72%{transform:translate(178px,126px) scale(1) rotate(45deg)}}
-.pow{position:absolute;left:-16%;top:17%;width:4.4em;height:3.6em;display:grid;place-items:center;font:700 clamp(18px,2.8vw,24px) var(--cs);background:#ffe600;clip-path:polygon(50% 0,61% 22%,85% 8%,78% 35%,100% 42%,80% 58%,95% 84%,68% 76%,60% 100%,47% 80%,24% 97%,26% 72%,0 70%,18% 52%,3% 27%,30% 30%);animation:powp .6s ease-in-out infinite alternate;rotate:-14deg}
+.pow{position:absolute;left:-16%;top:17%;width:4.4em;height:3.6em;display:grid;place-items:center;font:700 clamp(16px,2.8vw,24px) var(--cs);background:#ffe600;clip-path:polygon(50% 0,61% 22%,85% 8%,78% 35%,100% 42%,80% 58%,95% 84%,68% 76%,60% 100%,47% 80%,24% 97%,26% 72%,0 70%,18% 52%,3% 27%,30% 30%);animation:powp .6s ease-in-out infinite alternate;rotate:-14deg}
 @keyframes powp{to{transform:scale(1.12)}}
 .shake{animation:shk .09s linear 4}
 .fitxa{margin:34px auto 0;border-collapse:collapse;background:#ffffcc;font-size:17px;width:min(100%,580px)}
@@ -169,6 +189,13 @@ body.inf{cursor:wait;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http:
 .fitxa th em{color:var(--y);font-style:normal}
 .fitxa td{border:2px solid #000;padding:6px 10px;vertical-align:top}
 .fitxa td:first-child{font-weight:700;white-space:nowrap;background:#ffff99}
+@media(max-width:640px){
+  .hero{padding:12px 0 6px}.stage{height:min(300px,34vh);height:min(300px,34dvh)}
+  .story{font-size:20px;margin-bottom:12px;padding-left:1.2em}.story li{line-height:1.32}
+  #nadalbtn{display:block;width:100%}
+  .term{font-size:13px;margin-top:16px}
+  .fitxa{font-size:16px}.fitxa td{padding:6px 8px}
+}
 </style>
 <section class="scr" id="s-informatic" hidden>
   <h1 class="wa" data-pal="gold">Felicitació de nadal:</h1>
@@ -213,20 +240,33 @@ body.inf{cursor:wait;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http:
 @keyframes bob{50%{transform:translateY(-6px) rotate(-1deg)}}
 .tree{font:700 clamp(15px,2.6vw,20px)/1.15 "Courier New",monospace;color:var(--gr);margin:0 auto 10px;width:max-content;max-width:100%;overflow:hidden}
 .tree .st{color:#e0b000;display:inline-block;animation:spin 4s linear infinite}
-.tree .l{animation:lt .9s steps(1) infinite}@keyframes lt{50%{color:#c8c8c8}}.tree .c0{color:#e00}.tree .c1{color:#00e}.tree .c2{color:#e09a00}.tree .c3{color:#d0d}
+.tree .l{animation:lt .9s steps(1) infinite}@keyframes lt{50%{color:#c8c8c8}}
+.tree .c0{color:#e00}.tree .c1{color:#00e}.tree .c2{color:#e09a00}.tree .c3{color:#d0d}
 .tree .tk{color:#7a4a12}
 .bye{text-align:center;font:700 clamp(19px,3vw,23px)/1.3 var(--cs);margin:0 0 16px}
 .ctr{text-align:center}
 .gb{margin-top:36px;border:4px ridge var(--g);background:#f4f4ff;padding:16px}
 .gb h2{margin:0;font:700 24px var(--cs);color:var(--nav)}
-.gb .tiny{margin:2px 0 8px}
-.gb ol{padding-left:1.5em;margin:0 0 14px}
+.gb .sub{margin:2px 0 4px;font-size:13px;color:#444}
+.gb .st{margin:0 0 10px;font:13px/1.4 var(--ms);color:#333;min-height:1.4em}
+.gb ol{padding-left:1.6em;margin:0 0 14px;overflow-wrap:anywhere}
 .gb li{margin:6px 0}.gb li b{color:#c00}
+.gb li small{color:#666;font-size:13px;white-space:nowrap}
+.gb li.me{background:linear-gradient(100deg,transparent,var(--y) 2% 98%,transparent);padding:0 4px}
+.gb .del{font:12px var(--ms);background:none;border:0;color:#00e;text-decoration:underline;cursor:pointer;padding:6px 4px;min-height:32px}
 .gb form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:8px;align-items:end}
-@media(max-width:600px){.gb form{grid-template-columns:minmax(0,1fr)}}
 .gb label{display:grid;font:13px var(--ms);gap:2px}
 .gb input{font:16px "Times New Roman",serif;padding:8px;border:2px inset #fff;background:#fff;min-height:44px;width:100%}
+.gb input:disabled{background:#e4e4e4}
 .gb input:focus-visible{outline:2px solid var(--nav)}
+.gb .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+@media(max-width:640px){
+  .fin{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;align-items:center}
+  .fin .tree{grid-row:span 2;margin:0;font-size:13px}
+  .fin .bye{margin:0;text-align:left;font-size:18px}.fin .ctr{margin:0;text-align:left}
+  .bulb{width:10px;height:15px}
+  .gb{margin-top:26px;padding:12px}.gb form{grid-template-columns:minmax(0,1fr)}
+}
 </style>
 <section class="scr" id="s-nadal" hidden>
   <h1 class="wa" data-pal="xmas">Felicitació de nadal:</h1>
@@ -236,7 +276,7 @@ body.inf{cursor:wait;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http:
       <img src="bonnadal.jpeg" alt="Bon Nadal, dept. I.T., escrit a mà amb estrelles" title="Mi imagen de prueba" class="bn" width="480" height="266">
       <div class="lights bot" id="l2"></div>
     </figure>
-    <div>
+    <div class="fin">
       <pre class="tree" id="tree" aria-hidden="true"></pre>
       <p class="bye">Bon Nadal i feliç <span id="any">2027</span>!<br><small>de part de tot el dept. I.T.</small></p>
       <p class="ctr"><button class="b95" id="tornar">tornar</button></p>
@@ -244,27 +284,23 @@ body.inf{cursor:wait;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http:
   </div>
   <div class="gb">
     <h2>Llibre de visites</h2>
-    <p class="tiny">Les primeres entrades són de broma. La teva només es guarda en aquest navegador.</p>
+    <p class="sub">Deixa-hi la teva firma i unes paraules. Les cinc primeres entrades són de broma.</p>
+    <p class="st" id="gbs" role="status"></p>
     <ol id="gbl"></ol>
     <form id="gbf">
-      <label>Nom<input id="gbn" maxlength="30" required autocomplete="off"></label>
-      <label>Missatge<input id="gbm" maxlength="120" required autocomplete="off"></label>
-      <button class="b95">Signar</button>
+      <label>Firma<input id="gbn" maxlength="30" required autocomplete="name" placeholder="Ex.: la Marta de comptabilitat"></label>
+      <label>Descripció<input id="gbm" maxlength="120" required autocomplete="off" placeholder="Unes paraules per al dept. I.T."></label>
+      <input class="hp" id="gbw" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="b95" id="gbb">Signar</button>
     </form>
   </div>
 </section>
 
 </main>
+</div>
 
 <style>
-footer{border-top:4px double #000;padding:18px max(4vw,14px) 84px;text-align:center;font-size:15px;display:grid;gap:10px;justify-items:center}
-.lcd{font:700 22px/1 "Courier New",monospace;background:#000;color:#3f3;padding:3px 7px;letter-spacing:.18em;border:3px inset #888;cursor:help}
-.ring a{color:#00e}
-.obres{background:repeating-linear-gradient(-45deg,#000 0 10px,var(--y) 10px 20px);padding:5px}
-.obres span{display:block;background:var(--y);padding:3px 12px;font:700 14px var(--cs)}
-.tiny{font-size:13px;color:#444}
 #snd{position:fixed;right:12px;bottom:12px;z-index:45;font-size:14px;padding:8px 12px}
-@media(max-width:640px){#snd{right:6px;bottom:6px;width:44px;padding:0}#snd .lb{display:none}}
 #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
 .trl{position:fixed;pointer-events:none;z-index:41;font-size:17px;animation:tr .7s ease-out forwards;translate:-50% -50%}
 @keyframes tr{to{opacity:0;transform:translateY(26px) scale(.4) rotate(90deg)}}
@@ -276,38 +312,41 @@ footer{border-top:4px double #000;padding:18px max(4vw,14px) 84px;text-align:cen
 @keyframes pop{from{transform:scale(.6);opacity:0}}
 .win .bar{display:flex;align-items:center;justify-content:space-between;gap:8px;background:linear-gradient(90deg,var(--nav),#1084d0);color:#fff;font-weight:700;padding:3px 3px 3px 6px}
 .win.red .bar{background:linear-gradient(90deg,#800000,#e00)}
-.win .x{min-height:0;width:26px;height:22px;padding:0;font:700 14px/1 var(--ms)}
+.win .x{min-height:0;width:30px;height:26px;padding:0;font:700 15px/1 var(--ms)}
 .win .bd{display:flex;gap:12px;align-items:flex-start;padding:14px 12px 10px}
 .win .msg{flex:1}
 .ico{flex:none;width:34px;height:34px;border-radius:50%;color:#fff;font:700 22px/32px var(--ms);text-align:center;border:1px solid #000;background:radial-gradient(circle at 35% 35%,#ff7070,#c00000)}
 .ico.w{background:radial-gradient(circle at 35% 35%,#fff59a,#e0b000);color:#000}
 .ico.i,.ico.q{background:radial-gradient(circle at 35% 35%,#7fb0ff,#0030c0)}
 .win .bt{display:flex;gap:8px;justify-content:center;padding:0 10px 12px;flex-wrap:wrap}
-.win .bt .b95{min-width:84px;font-size:14px;padding:6px 12px;min-height:36px}
+.win .bt .b95{min-width:84px;font-size:14px;padding:6px 12px;min-height:40px}
 .rr{display:inline-block;animation:shk .15s linear infinite;font-weight:700;color:var(--nav)}
 #toast{position:fixed;left:50%;bottom:70px;translate:-50% 0;z-index:60;background:#ffffe1;border:1px solid #000;padding:8px 14px;font:14px var(--ms);box-shadow:3px 3px 0 rgba(0,0,0,.3);display:none;max-width:90vw;text-align:center}
 #toast.on{display:block;animation:pop .15s}
+@media(max-width:640px),(hover:none) and (pointer:coarse){#snd{position:absolute;top:3px;right:4px;bottom:auto;width:44px;padding:0}#snd .lb{display:none}}
+@media(max-width:640px){#toast{bottom:86px}}
+@media(max-height:500px) and (min-width:641px){
+  .wa{font-size:clamp(26px,9vh,42px);margin:2px 0 10px}
+  .kara li,.story li{line-height:1.22}.giftbox{padding-top:24px}.gift{width:min(100%,200px)}
+  .flood{height:60vh}.hero{padding:10px 0}
+  .kara{font-size:18px}.kara li{line-height:1.12}.hint{margin:2px 0 8px;font-size:13px}
+  #s-virus{padding-bottom:70px}#avisar{position:fixed;left:50%;bottom:10px;translate:-50% 0}
+}
 </style>
-<footer>
-  <div class="obres"><span>🚧 PÀGINA EN OBRES 🚧</span></div>
-  <div>Ets el visitant nº <span class="lcd" id="cnt" title="No hi cliquis 5 vegades">001337</span></div>
-  <div class="ring">[ <a href="#" id="prev">« anterior</a> | Anell web dels informàtics de guàrdia | <a href="#" id="next">següent »</a> ]</div>
-  <div class="tiny">Optimitzat per a Internet Explorer 6 a 800×600 · Fet amb el Bloc de notes · Darrera actualització: <span id="upd"></span></div>
-</footer>
-</div>
-
 <canvas id="snow" aria-hidden="true"></canvas>
 <div id="wins"></div>
 <div class="dvd" id="dvd" aria-hidden="true"></div>
 <div id="gl"></div>
 <div id="toast" role="status"></div>
-<button class="b95" id="snd" aria-pressed="true">🔊 So: SÍ</button>
+<button class="b95" id="snd" aria-pressed="true">🔊<span class="lb"> So: SÍ</span></button>
 
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const HOVER=matchMedia('(hover: hover) and (pointer: fine)').matches;
+const small=()=>innerWidth<=640;
+const lowH=()=>innerHeight<=500;
 const rnd=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.floor(Math.random()*a.length)];
 const store={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const body=document.body,wins=$('#wins');
@@ -321,7 +360,6 @@ const clearBag=()=>{bag.forEach(id=>{clearTimeout(id);clearInterval(id)});bag=[]
 /* dates */
 const now=new Date(),yr=now.getMonth()>=9?now.getFullYear()+1:now.getFullYear();
 $('#any').textContent=yr;
-$('#upd').textContent=now.toLocaleDateString('ca-ES');
 const dies=()=>{const d=new Date(),t=new Date(d.getFullYear(),d.getMonth(),d.getDate()),x=new Date(d.getFullYear(),11,25),n=Math.round((x-t)/864e5);return n>0?`Queden ${n} dies per a Nadal`:n===0?'Avui és Nadal':'Nadal ja ha passat'};
 
 /* WordArt: una lletra per span */
@@ -331,14 +369,16 @@ $$('.wa').forEach(el=>{el.setAttribute('aria-label',el.textContent.trim());let i
 const A={ctx:null,m:null,on:store.get('nadal-so',true)};
 const live=()=>A.on&&A.ctx&&A.ctx.state==='running';
 const upHint=()=>{if(live())$('#hint').textContent='♪ Karaoke patrocinat pel dept. I.T. — canteu fort!'};
-function unlock(){if(!A.on)return;try{if(!A.ctx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;A.ctx=new C();A.m=A.ctx.createGain();A.m.gain.value=.11;A.m.connect(A.ctx.destination)}if(A.ctx.state==='suspended')A.ctx.resume().then(upHint).catch(()=>{});else upHint()}catch(e){}}
-addEventListener('pointerdown',unlock,true);addEventListener('keydown',unlock,true);
+if(!HOVER)$('#hint').textContent='♪ Karaoke patrocinat pel dept. I.T. — toca la pantalla per activar el so';
+function unlock(){if(!A.on)return;try{if(!A.ctx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}A.ctx=new C();A.m=A.ctx.createGain();A.m.gain.value=.11;A.m.connect(A.ctx.destination)}if(A.ctx.state!=='running')A.ctx.resume().then(upHint).catch(()=>{});else upHint()}catch(e){}}
+['pointerdown','pointerup','touchend','click','keydown'].forEach(t=>addEventListener(t,unlock,true));
+document.addEventListener('visibilitychange',()=>{if(!A.ctx)return;if(document.hidden)A.ctx.suspend().catch(()=>{});else if(A.on)A.ctx.resume().catch(()=>{})});
 function tone(f,dt,d,type,v){if(!live())return;const t=A.ctx.currentTime+Math.max(0,dt||0),o=A.ctx.createOscillator(),g=A.ctx.createGain();o.type=type||'square';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(v||.2,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(A.m);o.start(t);o.stop(t+d+.05)}
 const bell=(f,dt)=>{tone(f*2,dt,1.1,'triangle',.2);tone(f*3.01,dt,.6,'sine',.07)};
 const errSnd=()=>{tone(880,0,.1,'square',.12);tone(587,.1,.18,'square',.12)};
 const blip=k=>tone(1100+(k||0)*90,0,.05,'square',.08);
 
-const N={F2:87.31,G2:98,C3:130.81,D3:146.83,G4:392,C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99,C6:1046.5};
+const N={F2:87.31,G2:98,C3:130.81,D3:146.83,C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99};
 /* [nota, semicorxeres, vers del karaoke, campana] — Jingle Bells (domini públic) */
 const B1=[['E5',2,0],['E5',2,0],['E5',4,1,1],['E5',2,2],['E5',2,2],['E5',4,3,1]];
 const B2=[['E5',2,4],['G5',2,4],['C5',3,5],['D5',1,5],['E5',8,6,1]];
@@ -364,13 +404,12 @@ function win({title='Error',ico='x',msg='',btns=["D'acord"],center=false,onBtn=n
   w.innerHTML=`<div class="bar"><span class="tt"></span><button class="b95 x" aria-label="Tancar">×</button></div><div class="bd"><div class="ico ${ico}">${ICO[ico]}</div><div class="msg"></div></div><div class="bt"></div>`;
   w.querySelector('.tt').textContent=title;w.querySelector('.msg').innerHTML=msg;
   const bt=w.querySelector('.bt');btns.forEach(b=>{const e=document.createElement('button');e.className='b95';e.textContent=b;bt.append(e)});
-  wins.append(w);const W=w.offsetWidth,H=w.offsetHeight;
+  wins.append(w);const W=w.offsetWidth,H=w.offsetHeight,bot=(small()||lowH())?92:70;
   if(center){w.style.left=Math.max(4,(innerWidth-W)/2)+'px';w.style.top=Math.max(10,(innerHeight-H)/2-30)+'px'}
-  else{w.style.left=rnd(4,Math.max(4,innerWidth-W-4))+'px';w.style.top=rnd(44,Math.max(44,innerHeight-H-70))+'px'}
+  else{w.style.left=rnd(4,Math.max(4,innerWidth-W-4))+'px';w.style.top=rnd(44,Math.max(44,innerHeight-H-bot))+'px'}
   w.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&onBtn)onBtn(w,b)});return w}
 
 /* ---------- escenes ---------- */
-const ORDER=['regal','virus','informatic','nadal'];
 const FAV=e=>`data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>${e}</text></svg>`;
 const META={
   regal:{t:'Felicitació de nadal',f:'🎁',mq:`★ BON NADAL DEL DEPARTAMENT D'INFORMÀTICA ★ Recordeu: no obriu mai adjunts sospitosos ★ (excepte aquest regal, que és de confiança) ★ ${dies()} ★`},
@@ -383,6 +422,7 @@ function show(id){if(!META[id])id='regal';if(id===cur)return;if(cur&&leave[cur])
 function go(id){if(going)return;going=true;const done=()=>{going=false;try{location.hash=id}catch(e){}setTimeout(()=>{if(cur!==id)show(id)},40)};
   if(RM){done();return}const g=$('#gl');g.classList.remove('on');void g.offsetWidth;g.classList.add('on');tone(110,0,.18,'sawtooth',.12);setTimeout(done,160)}
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
+const reveal=el=>{const r=el.getBoundingClientRect();if(r.bottom>innerHeight-(small()?20:10))el.scrollIntoView({block:'center',behavior:RM?'auto':'smooth'})};
 
 /* 1 · regal + karaoke */
 const kli=$$('#kara li'),ball=$('#ball'),gift=$('#gift');let lastBall=null,opening=false;
@@ -392,19 +432,20 @@ function karaNote(i){kli.forEach((l,k)=>l.classList.toggle('on',k===i));const l=
   lastBall={x,y};if(!RM&&Math.random()<.45)floatNote(l)}
 enter.regal=()=>{opening=false;gift.classList.remove('boom');lastBall=null;play('kara',karaNote)};
 leave.regal=()=>kli.forEach(l=>l.classList.remove('on'));
+addEventListener('resize',()=>{lastBall=null});
 function obrir(){if(opening||cur!=='regal')return;opening=true;stopSong();gift.classList.add('boom');[392,523,659,784].forEach((f,k)=>tone(f,k*.07,.12,'square',.12));
   const w=win({title:'Descarregant…',ico:'i',btns:[],center:true,msg:'<b>regal.exe</b> des de <i>dept-it.local</i><br>Temps restant: <span class="tl">calculant…</span><div class="pb95"><i></i></div>'});
   const bar=w.querySelector('.pb95 i'),tl=w.querySelector('.tl');let p=0;
   const id=every(()=>{p=Math.min(87,p+rnd(4,12));bar.style.width=p+'%';tl.textContent=pick(['3 segons','2 hores','4 anys','uns quants torrons','gairebé res']);blip(p/20);
-    if(p>=87){clearInterval(id);later(()=>{w.classList.add('red');w.querySelector('.tt').textContent='regal.exe';w.querySelector('.ico').className='ico x';w.querySelector('.ico').textContent='×';w.querySelector('.msg').innerHTML='<b>regal.exe</b> ha fet una operació no vàlida i es tancarà.<br><br>Si el problema persisteix, poseu-vos en contacte amb el proveïdor del regal.';errSnd();later(()=>go('virus'),1500)},450)}},130)}
+    if(p>=87){clearInterval(id);later(()=>{w.classList.add('red');w.querySelector('.tt').textContent='regal.exe';const ic=w.querySelector('.ico');ic.className='ico x';ic.textContent='×';w.querySelector('.msg').innerHTML='<b>regal.exe</b> ha fet una operació no vàlida i es tancarà.<br><br>Si el problema persisteix, poseu-vos en contacte amb el proveïdor del regal.';errSnd();later(()=>go('virus'),1500)},450)}},130)}
 $('#obrir').addEventListener('click',obrir);gift.addEventListener('click',obrir);
 
 /* 2 · virus */
 const vlist=$('#vlist'),flood=$('#flood'),avisar=$('#avisar'),dvd=$('#dvd');let vn=0,escapes=0,tx=0,ty=0,calling=false,bugs=[],raf=0;
 function addV(u){const li=document.createElement('li');const n=u||Math.min(24,7+Math.floor(vn/6)+Math.floor(rnd(0,4)));li.textContent='VIR'+'U'.repeat(n)+'S';
-  li.style.fontSize=Math.min(innerWidth<600?30:44,16+vn*.35+rnd(-4,10))+'px';li.style.marginLeft=(vn%8)*14+'px';
+  li.style.fontSize=Math.min(small()?28:44,16+vn*.35+rnd(-4,10))+'px';li.style.marginLeft=(vn%8)*(small()?9:14)+'px';
   if(Math.random()<.35)li.style.color=pick(['#d80020','#ff00a8','#0000ee']);if(Math.random()<.2)li.style.rotate=rnd(-4,4)+'deg';
-  vlist.append(li);vn++;while(vlist.children.length>70)vlist.firstChild.remove();flood.scrollTop=flood.scrollHeight;if(Math.random()<.25)tone(rnd(200,1400),0,.03,'square',.05)}
+  vlist.append(li);vn++;while(vlist.children.length>60)vlist.firstChild.remove();flood.scrollTop=flood.scrollHeight;if(Math.random()<.25)tone(rnd(200,1400),0,.03,'square',.05)}
 const ERRS=[
   ['Error','x',"S'ha produït un error fatal a <b>TORRONS.DLL</b>.",["D'acord"]],
   ['El Tió','q',"No s'ha trobat el Tió.<br>Voleu cagar igualment?",['Sí','No','Potser']],
@@ -419,10 +460,10 @@ const ERRS=[
   ['Correu','i',"Heu rebut 1 regal nou.<br>Era un virus.",['Ja ho veig']],
   ['Error','x',"Massa VIRUUUUUUUS al document.",['Afegir-ne més']],
   ['Calendari','w',()=>dies()+" i 0 bytes lliures.",["D'acord"]]];
-const MAXW=()=>innerWidth<600?6:12;
+const MAXW=()=>small()?5:12;
 function spawnErr(){if(cur!=='virus'||calling||wins.children.length>=MAXW())return;const [t,i,m,b]=pick(ERRS);
   win({title:t,ico:i,msg:typeof m==='function'?m():m,btns:b,onBtn:w=>{w.remove();tone(300,0,.05,'square',.1);later(spawnErr,60);later(spawnErr,220)}});errSnd()}
-function addBug(x,y){if(bugs.length>=7)return;const im=new Image();im.src='Virus.jpeg';im.alt='';const s=rnd(50,100);im.style.width=s+'px';dvd.append(im);const a=rnd(0,6.28),sp=rnd(1.4,2.8);
+function addBug(x,y){if(bugs.length>=(small()?4:7))return;const im=new Image();im.src='virus-dvd.png';im.alt='';const s=small()?rnd(40,70):rnd(50,100);im.style.width=s+'px';dvd.append(im);const a=rnd(0,6.28),sp=rnd(1.4,2.8);
   bugs.push({im,s,h:s*241/211,x:x??rnd(0,innerWidth-s),y:y??rnd(0,innerHeight-s),vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,r:0,vr:rnd(-3,3)})}
 function dvdLoop(){const sp=[];bugs.forEach(b=>{b.x+=b.vx;b.y+=b.vy;b.r+=b.vr;let hit=false;
     if(b.x<0){b.x=0;b.vx*=-1;hit=true}if(b.x+b.s>innerWidth){b.x=innerWidth-b.s;b.vx*=-1;hit=true}
@@ -431,14 +472,14 @@ function dvdLoop(){const sp=[];bugs.forEach(b=>{b.x+=b.vx;b.y+=b.vy;b.r+=b.vr;le
   sp.forEach(([x,y])=>addBug(x,y));raf=requestAnimationFrame(dvdLoop)}
 function dvdStop(){cancelAnimationFrame(raf);dvd.innerHTML='';dvd.classList.remove('fade');bugs=[]}
 enter.virus=()=>{body.classList.add('inf');vlist.innerHTML='';vn=0;escapes=0;tx=ty=0;calling=false;avisar.style.translate='';
-  for(let k=0;k<8;k++)addV(7);every(()=>addV(),RM?900:230);
-  let pc=0;const pct=$('#pct'),pbar=$('#pbar');every(()=>{pc=Math.min(99,pc+rnd(.4,3));pct.textContent=Math.floor(pc)+'%'+(pc>=99?' — gairebé infectat (no tanqueu la finestra)':'');pbar.style.width=pc+'%'},180);
-  later(spawnErr,700);every(spawnErr,1500);
+  for(let k=0;k<8;k++)addV(7);every(()=>addV(),RM?900:(small()?320:230));
+  let pc=0;const pct=$('#pct'),pbar=$('#pbar');every(()=>{pc=Math.min(99,pc+rnd(.4,3));pct.textContent=Math.floor(pc)+'%'+(pc>=99?' — gairebé infectat':'');pbar.style.width=pc+'%'},180);
+  later(spawnErr,700);every(spawnErr,small()?1900:1500);
   let sir=false;every(()=>{sir=!sir;tone(sir?880:622,0,.3,'sawtooth',.05)},340);
   let tb=false;every(()=>{document.title=(tb=!tb)?'⚠ VIRUS ⚠':'VIRUUUUUUUS!!!'},600);
   if(!RM){later(()=>{addBug();dvdLoop()},1200)}};
 leave.virus=()=>{body.classList.remove('inf');dvdStop()};
-avisar.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse'||calling||escapes>=2||cur!=='virus')return;escapes++;
+avisar.addEventListener('pointerenter',e=>{if(e.pointerType!=='mouse'||calling||escapes>=2||cur!=='virus'||getComputedStyle(avisar).position==='fixed')return;escapes++;
   const r=avisar.getBoundingClientRect(),ox=r.left-tx;let nx=tx+rnd(90,170)*(Math.random()<.5?-1:1);nx=Math.max(8-ox,Math.min(innerWidth-r.width-8-ox,nx));
   tx=nx;ty=Math.max(-70,Math.min(70,ty+rnd(-70,70)));avisar.style.translate=`${tx}px ${ty}px`;tone(1500,0,.06,'square',.1);
   toast(escapes===1?'Ui! No tan ràpid…':"Que no! L'informàtic està esmorzant. Torna-ho a provar.")});
@@ -458,7 +499,7 @@ enter.informatic=()=>{const st=$$('#story li'),nb=$('#nadalbtn'),hi=$('#heroimg'
   later(()=>{const s=$('#stage');s.classList.remove('shake');void s.offsetWidth;s.classList.add('shake');tone(70,0,.35,'square',.3);tone(50,.02,.4,'sawtooth',.2)},420);
   [[392,0,.1],[523.25,.11,.1],[659.25,.22,.1],[783.99,.33,.12],[1046.5,.5,.7]].forEach(([f,t,d])=>tone(f,t+.55,d,'square',.15));later(()=>bell(523.25,0),1050);
   st.forEach((l,k)=>later(()=>{l.classList.add('in');blip(k)},1100+k*650));
-  later(()=>{nb.classList.add('in');[523.25,659.25,783.99,1046.5].forEach(f=>{tone(f,0,.9,'square',.09);bell(f,0)})},1100+st.length*650+450);
+  later(()=>{nb.classList.add('in');reveal(nb);[523.25,659.25,783.99,1046.5].forEach(f=>{tone(f,0,.9,'square',.09);bell(f,0)})},1100+st.length*650+450);
   LOG.forEach((t,k)=>later(()=>{const p=document.createElement('p');p.textContent=t;term.append(p);term.scrollTop=term.scrollHeight},700+k*560));
   let m=3;const id=every(()=>{m=Math.min(100,m+rnd(.8,3.2));mpct.textContent=Math.floor(m)+'%'+(m>=100?' — PROTEGIT':'');mbar.style.width=m+'%';
     if(m>=100){clearInterval(id);mbar.classList.add('ok');ko.classList.add('on');[523.25,659.25,783.99,1046.5,1318.5].forEach((f,k)=>tone(f,k*.06,.15,'square',.1))}},120)};
@@ -470,43 +511,92 @@ const COLS=['#e00','#0a0','#e0b000','#00e','#d0d'];
 (()=>{const R=7;let h=' '.repeat(R)+'<span class="st">★</span>\n';
   for(let r=1;r<=R;r++){let inner='';for(let c=0;c<2*r-1;c++){inner+=Math.random()<.42?`<span class="l c${Math.floor(rnd(0,4))}" style="animation-delay:${rnd(-1,0).toFixed(2)}s">o</span>`:pick(['*','~','^','*'])}h+=' '.repeat(R-r)+'/'+inner+'\\\n'}
   h+=' '.repeat(R-1)+'<span class="tk">|||</span>\n'+' '.repeat(R-4)+'<span class="tk">\\_______/</span>';$('#tree').innerHTML=h})();
-const SEED=[['El Tió','Aquest any cago torrons, no virus. Prometo.'],['La impressora del 2n pis','ERROR 49. Bon Nadal igualment.'],['El servidor del soterrani',"Un altre any sense que m'apagueu. Gràcies (crec)."],['Un ratolí amb bola','Trobo a faltar el 1998.'],['El caganer','Sóc darrere del riu de paper de plata. No em busqueu.']];
-function gbRender(){const gbl=$('#gbl'),mine=store.get('nadal-llibre',[]);gbl.innerHTML='';
-  [...SEED.map(([n,m])=>({n,m})),...(Array.isArray(mine)?mine:[])].forEach(e=>{const li=document.createElement('li'),b=document.createElement('b');b.textContent=String(e.n);li.append(b,' — '+String(e.m));gbl.append(li)})}
-$('#gbf').addEventListener('submit',e=>{e.preventDefault();const n=$('#gbn').value.trim(),m=$('#gbm').value.trim();if(!n||!m)return;const mine=store.get('nadal-llibre',[]);const list=Array.isArray(mine)?mine:[];list.push({n,m,t:Date.now()});store.set('nadal-llibre',list);gbRender();e.target.reset();toast('Gràcies per signar! (només ho veus tu)');bell(783.99,0)});
-enter.nadal=()=>{gbRender();play('full')};
 $('#tornar').addEventListener('click',()=>go('regal'));
 
-/* neu d'asteriscs */
-const cv=$('#snow'),cx=cv.getContext('2d');let W=0,H=0,fl=[];
+/* ---------- llibre de visites compartit ----------
+   A la pàgina publicada a Claude: base de dades de l'artifact (una firma per persona, editable).
+   Al teu servidor: llibre.php (si hi és). Si no hi ha cap de les dues: només en aquest navegador. */
+const SEED=[['El Tió','Aquest any cago torrons, no virus. Prometo.'],['La impressora del 2n pis','ERROR 49. Bon Nadal igualment.'],['El servidor del soterrani',"Un altre any sense que m'apagueu. Gràcies (crec)."],['Un ratolí amb bola','Trobo a faltar el 1998.'],['El caganer','Sóc darrere del riu de paper de plata. No em busqueu.']];
+const gbl=$('#gbl'),gbs=$('#gbs'),gbf=$('#gbf'),gbn=$('#gbn'),gbm=$('#gbm'),gbb=$('#gbb');
+const GB={mode:'',db:null,uid:null,owner:false,list:[],ro:false,busy:false};
+const clean=(v,n)=>String(v??'').replace(/\s+/g,' ').trim().slice(0,n);
+const fmt=t=>{const d=new Date(+t);return t&&!isNaN(d)?d.toLocaleDateString('ca-ES'):''};
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const retry=async f=>{try{return await f()}catch(e){if(e&&e.code==='unavailable'){await wait(400+Math.random()*600);return f()}throw e}};
+function gbRow(n,m,t,e){const li=document.createElement('li'),b=document.createElement('b');b.textContent=clean(n,30)||'Anònim';li.append(b,' — '+clean(m,120));
+  const d=fmt(t);if(d){const s=document.createElement('small');s.textContent=' · '+d;li.append(s)}
+  if(e&&e.id&&e.id===GB.uid)li.classList.add('me');
+  if(e&&GB.mode==='db'&&e.id&&(e.id===GB.uid||GB.owner)){const x=document.createElement('button'),lab=e.id===GB.uid?'esborrar la meva':'esborrar';x.type='button';x.className='del';x.textContent=lab;
+    x.addEventListener('click',()=>{if(x.dataset.ok){gbDel(e.id);return}x.dataset.ok='1';x.textContent='segur? torna a clicar';setTimeout(()=>{delete x.dataset.ok;x.textContent=lab},3000)});li.append(' ',x)}
+  return li}
+function gbRender(){gbl.textContent='';SEED.forEach(([n,m])=>gbl.append(gbRow(n,m)));GB.list.forEach(e=>gbl.append(gbRow(e.nom,e.msg,e.t,e)))}
+const gbStatus=t=>{gbs.textContent=t};
+function gbIdle(){if(GB.ro)return;gbStatus(GB.mode==='db'?'Tothom que obre aquesta felicitació veu les firmes. Cada persona signa un cop i pot editar la seva firma quan vulgui.':GB.mode==='php'?'Tothom que obre aquesta felicitació veu les firmes.':'Les firmes només es guarden en aquest navegador.')}
+function gbReadOnly(t){GB.ro=true;[gbn,gbm,gbb].forEach(el=>{el.disabled=true});gbStatus(t)}
+async function gbDb(){GB.mode='db';gbStatus('Carregant el llibre…');let db=null,user=null;
+  try{[db,user]=await Promise.all([window.claude.use('db'),window.claude.use('user')])}catch(e){}
+  if(!db){GB.mode='';gbRender();gbReadOnly('El llibre compartit no està disponible en aquesta vista.');return}
+  GB.db=db;
+  if(user){try{GB.uid=await user.id()}catch(e){}try{GB.owner=(await user.isOwner())??false}catch(e){}let cw=null;try{cw=await user.can('data.write')}catch(e){}if(cw===false)GB.ro=true}
+  if(!GB.uid)GB.ro=true;
+  if(GB.ro)gbReadOnly('Pots llegir totes les firmes, però per signar necessites permís per participar en aquesta pàgina.');
+  let tm=setTimeout(()=>gbStatus("Encara no s'ha pogut connectar amb el llibre; potser no està al dia."),10000);
+  db.collection('llibre').orderBy('t','asc').limit(500).onSnapshot(snap=>{
+    GB.list=snap.docs.map(d=>{const x=d.data()||{};return{id:d.id,nom:x.nom,msg:x.msg,t:x.t}});
+    if(!snap.metadata.fromCache){clearTimeout(tm);gbIdle()}
+    const mine=GB.list.find(e=>e.id===GB.uid);if(!GB.busy)gbb.textContent=mine?'Actualitzar la meva firma':'Signar';
+    if(mine&&!gbn.value&&!gbm.value&&document.activeElement!==gbn&&document.activeElement!==gbm){gbn.value=clean(mine.nom,30);gbm.value=clean(mine.msg,120)}
+    gbRender()},()=>{clearTimeout(tm);gbStatus("No s'ha pogut carregar el llibre compartit.")})}
+async function gbPhp(){try{const r=await fetch('llibre.php',{cache:'no-store'});if(!r.ok||!(r.headers.get('content-type')||'').includes('json'))return false;const d=await r.json();if(!Array.isArray(d))return false;
+  GB.mode='php';GB.list=d.map(x=>({nom:x.nom,msg:x.msg,t:x.t}));gbRender();gbIdle();return true}catch(e){return false}}
+function gbLocal(){GB.mode='local';const s=store.get('nadal-llibre',[]);GB.list=(Array.isArray(s)?s:[]).map(x=>({nom:x.nom??x.n,msg:x.msg??x.m,t:x.t}));gbRender();gbIdle()}
+async function gbDel(id){if(GB.mode!=='db')return;try{await retry(()=>GB.db.doc('llibre/'+id).delete());if(id===GB.uid){gbn.value='';gbm.value=''}toast('Firma esborrada')}catch(e){gbStatus("No s'ha pogut esborrar la firma.")}}
+gbf.addEventListener('submit',async e=>{e.preventDefault();if(GB.busy||GB.ro||!GB.mode)return;const nom=clean(gbn.value,30),msg=clean(gbm.value,120);if(!nom||!msg)return;
+  GB.busy=true;gbb.disabled=true;const old=gbb.textContent;gbb.textContent='Desant…';
+  try{
+    if(GB.mode==='db'){const mine=GB.list.find(x=>x.id===GB.uid);await retry(()=>GB.db.doc('llibre/'+GB.uid).set({nom,msg,t:mine&&mine.t?mine.t:Date.now(),editat:Date.now()}));toast(mine?'Firma actualitzada!':'Gràcies per signar!');gbb.textContent='Actualitzar la meva firma'}
+    else if(GB.mode==='php'){const r=await fetch('llibre.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nom,msg,web:$('#gbw').value})});if(r.status===429)throw{code:'rate'};if(!r.ok)throw{code:'http'};const d=await r.json();if(Array.isArray(d))GB.list=d.map(x=>({nom:x.nom,msg:x.msg,t:x.t}));gbf.reset();gbRender();toast('Gràcies per signar!');gbb.textContent=old}
+    else{const s=store.get('nadal-llibre',[]),l=Array.isArray(s)?s:[];l.push({nom,msg,t:Date.now()});store.set('nadal-llibre',l);GB.list=l.map(x=>({nom:x.nom??x.n,msg:x.msg??x.m,t:x.t}));gbf.reset();gbRender();toast('Gràcies per signar!');gbb.textContent=old}
+    bell(783.99,0);const last=gbl.lastElementChild;if(last)reveal(last);
+  }catch(err){gbb.textContent=old;const c=err&&err.code;
+    if(c==='invalid_argument'&&GB.mode==='db')gbReadOnly('No tens permís per signar en aquesta pàgina, però pots llegir les firmes.');
+    else if(c==='quota_exceeded')gbStatus('El llibre és ple! No hi caben més firmes.');
+    else if(c==='rate')gbStatus('Massa ràpid! Espera uns segons i torna-ho a provar.');
+    else gbStatus("No s'ha pogut desar la firma. Torna-ho a provar.")}
+  GB.busy=false;if(!GB.ro)gbb.disabled=false});
+const hasClaude=()=>!!(window.claude&&typeof window.claude.use==='function');
+async function gbInit(){gbRender();if(hasClaude())return gbDb();if(/^https?:/.test(location.protocol)&&await gbPhp())return;if(hasClaude())return gbDb();gbLocal()}
+enter.nadal=()=>{play('full');if(GB.mode==='php')gbPhp()};
+
+/* ---------- neu d'asteriscs (glifs precalculats) ---------- */
+const cv=$('#snow'),cx=cv.getContext('2d');let W=0,H=0,DPR=1,fl=[];const spr=new Map();
 const SNOW={regal:{ch:['*'],col:['#9c9c9c'],n:55,v:1},virus:{ch:['0','1','✖'],col:['rgba(216,0,32,.5)'],n:70,v:2.6},informatic:{ch:['*','✦'],col:['#d4a800','#9c9c9c'],n:45,v:1.2},nadal:{ch:['*','✶','❄'],col:['#d80020','#008a00','#d4a800','#9c9c9c'],n:95,v:1.1},tio:{ch:['💩'],col:['#000'],n:40,v:1.4}};
 let cfg=SNOW.regal;
-function rsz(){const d=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0)}
-const flake=top=>({x:rnd(0,W),y:top?rnd(-H,0):-30,s:rnd(12,26),v:rnd(.5,1.4),w:rnd(0,6.28),ch:pick(cfg.ch),c:pick(cfg.col)});
+function rsz(){DPR=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);cx.setTransform(DPR,0,0,DPR,0,0);spr.clear()}
+function sprite(ch,c,s){const k=ch+'|'+c+'|'+s;let o=spr.get(k);if(!o){const w=Math.ceil(s*1.5);o=document.createElement('canvas');o.width=o.height=Math.ceil(w*DPR);const g=o.getContext('2d');g.scale(DPR,DPR);g.font=`${s}px "Times New Roman",serif`;g.fillStyle=c;g.textAlign='center';g.textBaseline='middle';g.fillText(ch,w/2,w/2);o.w=w;spr.set(k,o)}return o}
+const flake=top=>({x:rnd(0,W),y:top?rnd(-H,0):-30,s:2*Math.round(rnd(6,13)),v:rnd(.5,1.4),w:rnd(0,6.28),ch:pick(cfg.ch),c:pick(cfg.col)});
 function setSnow(){cfg=body.classList.contains('tio')?SNOW.tio:(SNOW[cur]||SNOW.regal);fl.forEach(f=>{f.ch=pick(cfg.ch);f.c=pick(cfg.col)})}
-function snowLoop(){cx.clearRect(0,0,W,H);while(fl.length<cfg.n)fl.push(flake(true));if(fl.length>cfg.n)fl.length=cfg.n;
-  for(const f of fl){f.y+=f.v*cfg.v;f.w+=.02;f.x+=Math.sin(f.w)*.5;if(f.y>H+30)Object.assign(f,flake(false));cx.font=`${f.s|0}px "Times New Roman",serif`;cx.fillStyle=f.c;cx.fillText(f.ch,f.x,f.y)}
+function snowLoop(){cx.clearRect(0,0,W,H);const n=Math.round(cfg.n*(W<=640?.55:1));while(fl.length<n)fl.push(flake(true));if(fl.length>n)fl.length=n;
+  for(const f of fl){f.y+=f.v*cfg.v;f.w+=.02;f.x+=Math.sin(f.w)*.5;if(f.y>H+30)Object.assign(f,flake(false));const o=sprite(f.ch,f.c,f.s);cx.drawImage(o,f.x-o.w/2,f.y-o.w/2,o.w,o.w)}
   requestAnimationFrame(snowLoop)}
 if(!RM){rsz();addEventListener('resize',rsz);snowLoop()}
 
-/* rastre del cursor */
+/* rastre del cursor (només amb ratolí) */
 const TR={regal:'✶',virus:'✖',informatic:'⚡',nadal:'✶'};let lt=0;
-if(HOVER&&!RM)addEventListener('pointermove',e=>{const n=performance.now();if(n-lt<45||$$('.trl').length>24)return;lt=n;const s=document.createElement('span');s.className='trl';s.textContent=body.classList.contains('tio')?'💩':(TR[cur]||'✶');s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';s.style.color=pick(['#d4a800','#d80020','#008a00','#0000ee']);body.append(s);s.addEventListener('animationend',()=>s.remove())});
+if(HOVER&&!RM)addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const n=performance.now();if(n-lt<45||$$('.trl').length>24)return;lt=n;const s=document.createElement('span');s.className='trl';s.textContent=body.classList.contains('tio')?'💩':(TR[cur]||'✶');s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';s.style.color=pick(['#d4a800','#d80020','#008a00','#0000ee']);body.append(s);s.addEventListener('animationend',()=>s.remove())});
 
-/* toast, so, comptador, anell web, mode Tió */
+/* toast, so, mode Tió */
 let tt=0;function toast(t){const e=$('#toast');e.textContent=t;e.classList.remove('on');void e.offsetWidth;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2600)}
-const snd=$('#snd'),sndUI=()=>{snd.innerHTML=A.on?'🔊<span class="lb"> So: SÍ</span>':'🔇<span class="lb"> So: NO</span>';snd.setAttribute('aria-label',A.on?'So activat':'So desactivat');snd.setAttribute('aria-pressed',String(A.on))};sndUI();
+const snd=$('#snd'),sndUI=()=>{snd.innerHTML=A.on?'🔊<span class="lb"> So: SÍ</span>':'🔇<span class="lb"> So: NO</span>';snd.setAttribute('aria-pressed',String(A.on));snd.setAttribute('aria-label',A.on?'So activat':'So desactivat')};sndUI();
 snd.addEventListener('click',()=>{A.on=!A.on;store.set('nadal-so',A.on);sndUI();if(A.on)unlock();else if(A.ctx)A.ctx.suspend().catch(()=>{})});
-const visits=(+store.get('nadal-visites',0)||0)+1;store.set('nadal-visites',visits);$('#cnt').textContent=String(1336+visits).padStart(6,'0');
 function tio(){body.classList.toggle('tio');const on=body.classList.contains('tio');setSnow();toast(on?'💩 CAGA TIÓ! 💩 Mode secret activat':'Mode Tió desactivat');if(on)[523,659,784,1047].forEach((f,k)=>tone(f,k*.1,.2,'square',.15))}
-let cc=0;$('#cnt').addEventListener('click',()=>{if(++cc>=5){cc=0;tio()}});
+let cc=0,ct=0;$$('.wa').forEach(w=>w.addEventListener('click',()=>{const n=Date.now();cc=n-ct<1500?cc+1:1;ct=n;if(cc>=5){cc=0;tio()}}));
 const KON=['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];let kp=0;
 addEventListener('keydown',e=>{kp=e.key===KON[kp]?kp+1:(e.key===KON[0]?1:0);if(kp===KON.length){kp=0;tio()}});
-$('#prev').addEventListener('click',e=>{e.preventDefault();go(ORDER[(ORDER.indexOf(cur)+3)%4])});
-$('#next').addEventListener('click',e=>{e.preventDefault();go(ORDER[(ORDER.indexOf(cur)+1)%4])});
 if(RM)$('#mq').setAttribute('scrollamount','0');
 
 show(location.hash.slice(1)||'regal');
+gbInit();
 }
 </script>
 </body>
